@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Private Browser</string>
+    <string name="url_hint">Адрес или поисковый запрос</string>
+    <string name="go">Ок</string>
+    <string name="back">←</string>
+</resources>
