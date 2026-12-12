@@ -36,5 +36,5 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.core:core-ktx:1.13.1")
     // Сверьте последнюю версию: https://maven.mozilla.org/maven2/org/mozilla/geckoview/geckoview-omni/
-    implementation("org.mozilla.geckoview:geckoview-omni:162.0.20261204170453")
-}
+    implementation("org.mozilla.geckoview:geckoview-omni:157.0.20260924084938")
+} 
